@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="314" viewBox="0 0 1100 314" fill="none">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17070D"/>
+      <stop offset="100%" stop-color="#110409"/>
+    </linearGradient>
+    <linearGradient id="focusCardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#270B16"/>
+      <stop offset="100%" stop-color="#19070E"/>
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect x="10" y="8" width="706" height="298" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Terminal Window -->
+  <rect x="10" y="8" width="706" height="298" rx="16" fill="url(#termBg)" stroke="#8F2A4D" stroke-width="1"/>
+  <g clip-path="url(#termClip)">
+    <rect x="10" y="8" width="706" height="40" fill="#230A13"/>
+    <line x1="10" y1="48" x2="716" y2="48" stroke="#4D1E30" stroke-width="0.9"/>
+    <circle cx="32" cy="28" r="5" fill="#E11D62"/>
+    <circle cx="49" cy="28" r="5" fill="#9D2952"/>
+    <circle cx="66" cy="28" r="5" fill="#5A2237"/>
+    <text x="363.0" y="32" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#B3929B">yourname@portfolio: ~</text>
+    <text x="32" y="76" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#85636D">1</text><text x="58" y="76" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.2" fill="#FF4D88">$<tspan fill="#F7ECEF" font-weight="600">  whoami</tspan></text><text x="32" y="95" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#85636D">2</text><text x="58" y="95" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.6" fill="#E7D2D8">Your Name  ·  AI/ML Engineer  ·  Full-Stack Developer</text><text x="32" y="116" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#85636D">3</text><text x="58" y="116" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.2" fill="#FF4D88">$<tspan fill="#F7ECEF" font-weight="600">  cat education.txt</tspan></text><text x="32" y="135" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#85636D">4</text><text x="58" y="135" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.6" fill="#E7D2D8">B.S. Computer Science  ·  Your University  ·  CGPA 3.85</text><text x="32" y="156" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#85636D">5</text><text x="58" y="156" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.2" fill="#FF4D88">$<tspan fill="#F7ECEF" font-weight="600">  cat experience.txt</tspan></text><text x="32" y="175" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#85636D">6</text><text x="58" y="175" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.6" fill="#E7D2D8">Full-Stack &amp; AI Developer  ·  Your Org  ·  2024 – 2026</text><text x="32" y="196" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#85636D">7</text><text x="58" y="196" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.2" fill="#FF4D88">$<tspan fill="#F7ECEF" font-weight="600">  ls ./shipped</tspan></text><text x="32" y="215" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#85636D">8</text><text x="58" y="215" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.6" fill="#E7D2D8">policyguard-ai   payment-gateway   style-ai   tenant-saas</text><text x="32" y="236" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#85636D">9</text><text x="58" y="236" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.2" fill="#FF4D88">$<tspan fill="#F7ECEF" font-weight="600">  echo $PRINCIPLE</tspan></text><text x="32" y="255" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#85636D">10</text><text x="58" y="255" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.6" fill="#E7D2D8">systems that hold up  ·  AI whose answers can be checked</text><text x="32" y="280" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#85636D">11</text><text x="58" y="280" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#FF4D88">$</text><rect x="72" y="270" width="7.5" height="12.5" rx="1" fill="#FF4D88"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.48;0.5;1" dur="1.05s" repeatCount="indefinite"/></rect>
+  </g>
+
+  <!-- Right Stacked Focus Cards -->
+  
+    <rect x="736" y="8" width="354" height="92" rx="14" fill="url(#focusCardBg)" stroke="#8F2A4D" stroke-width="0.9"/>
+    <circle cx="1062" cy="36" r="36" fill="#E11D62" opacity="0.11"/>
+    <text x="760" y="34" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.8" fill="#FF9EC0">PRIMARY LANGUAGE</text>
+    <text x="760" y="65" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#F7ECEF">Python</text>
+    <text x="760" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#B3929B">APIs · ML pipelines · automation</text>
+    <rect x="736" y="111" width="354" height="92" rx="14" fill="url(#focusCardBg)" stroke="#8F2A4D" stroke-width="0.9"/>
+    <circle cx="1062" cy="139" r="36" fill="#E11D62" opacity="0.11"/>
+    <text x="760" y="137" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.8" fill="#FF9EC0">WEB &amp; FULL-STACK</text>
+    <text x="760" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#F7ECEF">TypeScript</text>
+    <text x="760" y="187" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#B3929B">React · Next.js · Node.js</text>
+    <rect x="736" y="214" width="354" height="92" rx="14" fill="url(#focusCardBg)" stroke="#8F2A4D" stroke-width="0.9"/>
+    <circle cx="1062" cy="242" r="36" fill="#E11D62" opacity="0.11"/>
+    <text x="760" y="240" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.8" fill="#FF9EC0">DRAWN TO</text>
+    <text x="760" y="271" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#F7ECEF">System Design</text>
+    <text x="760" y="290" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#B3929B">Scalable APIs · clean architecture</text>
+</svg>

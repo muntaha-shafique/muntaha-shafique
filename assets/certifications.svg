@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="276" viewBox="0 0 1100 276" fill="none">
+  <defs>
+    <linearGradient id="certFrame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A1127"/>
+      <stop offset="50%" stop-color="#751638"/>
+      <stop offset="100%" stop-color="#3E0F21"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="8" width="1080" height="260" rx="18" fill="url(#certFrame)" stroke="#FF4D88" stroke-opacity="0.45" stroke-width="1"/>
+  
+    <rect x="32.0" y="30.0" width="248.5" height="101.0" rx="12" fill="#1C0911" stroke="#8F2A4D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="50.0" y="54.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="1.8" fill="#FF9EC0">AWS</text>
+    <circle cx="264.5" cy="50.0" r="2.6" fill="#FF9EC0" opacity="0.95"/><circle cx="255.5" cy="50.0" r="2.6" fill="#FF9EC0" opacity="0.83"/>
+    <text x="50.0" y="82.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">AWS Certified AI Practitioner</text><text x="50.0" y="99.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">AWS Academy Graduate —</text><text x="50.0" y="116.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">Cloud Foundations</text>
+    <rect x="294.5" y="30.0" width="248.5" height="101.0" rx="12" fill="#1C0911" stroke="#8F2A4D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="312.5" y="54.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="1.8" fill="#FF9EC0">NPTEL</text>
+    <circle cx="527.0" cy="50.0" r="2.6" fill="#FF9EC0" opacity="0.95"/><circle cx="518.0" cy="50.0" r="2.6" fill="#FF9EC0" opacity="0.83"/><circle cx="509.0" cy="50.0" r="2.6" fill="#FF9EC0" opacity="0.71"/>
+    <text x="312.5" y="82.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">Database Management System</text><text x="312.5" y="99.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">Fundamentals of AI</text><text x="312.5" y="116.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">Deep Learning</text>
+    <rect x="557.0" y="30.0" width="248.5" height="101.0" rx="12" fill="#1C0911" stroke="#8F2A4D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="575.0" y="54.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="1.8" fill="#FF9EC0">MONGODB</text>
+    <circle cx="789.5" cy="50.0" r="2.6" fill="#FF9EC0" opacity="0.95"/>
+    <text x="575.0" y="82.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">Certified Associate</text><text x="575.0" y="99.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">Developer</text>
+    <rect x="819.5" y="30.0" width="248.5" height="101.0" rx="12" fill="#1C0911" stroke="#8F2A4D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="837.5" y="54.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="1.8" fill="#FF9EC0">ORACLE</text>
+    <circle cx="1052.0" cy="50.0" r="2.6" fill="#FF9EC0" opacity="0.95"/><circle cx="1043.0" cy="50.0" r="2.6" fill="#FF9EC0" opacity="0.83"/>
+    <text x="837.5" y="82.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">Java Foundations Associate</text><text x="837.5" y="99.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">Foundations Associate —</text><text x="837.5" y="116.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">Database</text>
+    <rect x="32.0" y="145.0" width="248.5" height="101.0" rx="12" fill="#1C0911" stroke="#8F2A4D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="50.0" y="169.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="1.8" fill="#FF9EC0">CISCO</text>
+    <circle cx="264.5" cy="165.0" r="2.6" fill="#FF9EC0" opacity="0.95"/><circle cx="255.5" cy="165.0" r="2.6" fill="#FF9EC0" opacity="0.83"/><circle cx="246.5" cy="165.0" r="2.6" fill="#FF9EC0" opacity="0.71"/><circle cx="237.5" cy="165.0" r="2.6" fill="#FF9EC0" opacity="0.59"/><circle cx="228.5" cy="165.0" r="2.6" fill="#FF9EC0" opacity="0.47"/>
+    <text x="50.0" y="197.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">HTML · CSS Essentials</text><text x="50.0" y="214.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">JavaScript Essentials 1 &amp; 2</text><text x="50.0" y="231.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">Python Essentials 1</text>
+    <rect x="294.5" y="145.0" width="248.5" height="101.0" rx="12" fill="#1C0911" stroke="#8F2A4D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="312.5" y="169.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="1.8" fill="#FF9EC0">GITHUB</text>
+    <circle cx="527.0" cy="165.0" r="2.6" fill="#FF9EC0" opacity="0.95"/>
+    <text x="312.5" y="197.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">GitHub Foundations</text>
+    <rect x="557.0" y="145.0" width="248.5" height="101.0" rx="12" fill="#1C0911" stroke="#8F2A4D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="575.0" y="169.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="1.8" fill="#FF9EC0">PEARSON</text>
+    <circle cx="789.5" cy="165.0" r="2.6" fill="#FF9EC0" opacity="0.95"/>
+    <text x="575.0" y="197.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">IT Specialist —</text><text x="575.0" y="214.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">HTML and CSS</text>
+    <rect x="819.5" y="145.0" width="248.5" height="101.0" rx="12" fill="#1C0911" stroke="#8F2A4D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="837.5" y="169.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" letter-spacing="1.8" fill="#FF9EC0">UDEMY</text>
+    <circle cx="1052.0" cy="165.0" r="2.6" fill="#FF9EC0" opacity="0.95"/>
+    <text x="837.5" y="197.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">Microsoft Azure Hands-On</text><text x="837.5" y="214.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F7ECEF">AZ-900 · AZ-104 · AZ-305</text>
+</svg>

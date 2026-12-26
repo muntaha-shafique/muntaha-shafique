@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="212" viewBox="0 0 1100 212" fill="none">
+  <defs>
+    <linearGradient id="footBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#220812"/>
+      <stop offset="50%" stop-color="#6B1434"/>
+      <stop offset="100%" stop-color="#260914"/>
+    </linearGradient>
+    <radialGradient id="footGlow" cx="0.5" cy="0.42" r="0.52">
+      <stop offset="0%" stop-color="#FF4D88" stop-opacity="0.42">
+        <animate attributeName="stop-opacity" values="0.34;0.5;0.34" dur="5.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#220812" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="footSheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF9EC0" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="10" y="8" width="1080" height="196" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <rect x="10" y="8" width="1080" height="196" rx="20" fill="url(#footBg)" stroke="#8F2A4D" stroke-width="1"/>
+  <g clip-path="url(#footClip)">
+    <rect x="10" y="8" width="1080" height="196" fill="url(#footGlow)"/>
+    <rect x="-320" y="0" width="260" height="212" fill="url(#footSheen)" transform="skewX(-18)">
+      <animate attributeName="x" values="-360;1360" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <line x1="64" y1="36" x2="1036" y2="36" stroke="#FF9EC0" stroke-opacity="0.22" stroke-width="0.8"/>
+    <text x="550.0" y="114" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="700" letter-spacing="-1" fill="#F7ECEF">Your Name</text>
+    <text x="550.0" y="148" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#FF9EC0">Building systems that can explain themselves.</text>
+    <text x="550.0" y="176" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="2.8" fill="#E7D2D8" opacity="0.72">ENGINEERING INTELLIGENCE  ·  DESIGNING EXPERIENCES</text>
+  </g>
+</svg>

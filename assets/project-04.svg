@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="276" viewBox="0 0 1100 276" fill="none">
+  <defs>
+    <linearGradient id="projBg-04" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1D0810"/>
+      <stop offset="56%" stop-color="#210913"/>
+      <stop offset="100%" stop-color="#481026"/>
+    </linearGradient>
+    <radialGradient id="projGlow-04" cx="0.84" cy="0.46" r="0.46">
+      <stop offset="0%" stop-color="#E11D62" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#210913" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="projClip-04">
+      <rect x="10" y="8" width="1080" height="260" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <rect x="10" y="8" width="1080" height="260" rx="18" fill="url(#projBg-04)" stroke="#8F2A4D" stroke-width="1"/>
+  <g clip-path="url(#projClip-04)">
+    <rect x="10" y="8" width="1080" height="260" fill="url(#projGlow-04)"/>
+    <!-- Subtle vertical divider between text and diagram -->
+    <line x1="668" y1="28" x2="668" y2="248" stroke="#4D1E30" stroke-opacity="0.45" stroke-width="0.9"/>
+
+    <text x="42" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" letter-spacing="1.8" fill="#FF9EC0"><tspan fill="#FF4D88" font-weight="700">04</tspan>  ·  SAAS · SECURITY · 2026</text>
+    <text x="42" y="86" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#F7ECEF">Multi-Tenant SaaS</text>
+    <text x="42" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" fill="#E7D2D8">Many organisations, one database, no cross-tenant access.</text>
+    <text x="42" y="136" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#B3929B"><tspan fill="#FF4D88" font-weight="700">BUILT » </tspan>tenant_id-scoped middleware, 4-level JWT/RBAC, one-command deploy</text>
+
+    <line x1="42" y1="150" x2="640" y2="150" stroke="#4D1E30" stroke-opacity="0.5" stroke-width="0.7"/>
+    <text x="42" y="185" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" fill="#F7ECEF">50+</text><text x="42" y="203" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.2" fill="#B3929B">concurrent tenants</text><line x1="217" y1="158" x2="217" y2="202" stroke="#4D1E30" stroke-opacity="0.7" stroke-width="0.8"/><text x="237" y="185" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" fill="#F7ECEF">0</text><text x="237" y="203" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.2" fill="#B3929B">unauthorised-access incidents</text><line x1="412" y1="158" x2="412" y2="202" stroke="#4D1E30" stroke-opacity="0.7" stroke-width="0.8"/><text x="432" y="185" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" fill="#F7ECEF">&lt;2 min</text><text x="432" y="203" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.2" fill="#B3929B">setup, down from 45</text>
+    <rect x="42" y="224" width="68" height="24" rx="12" fill="#2A0C18" stroke="#8F2A4D" stroke-width="0.8"/><text x="76" y="240" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#E7D2D8">Node.js</text><rect x="117.5" y="224" width="54" height="24" rx="12" fill="#2A0C18" stroke="#8F2A4D" stroke-width="0.8"/><text x="145" y="240" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#E7D2D8">React</text><rect x="180.0" y="224" width="87" height="24" rx="12" fill="#2A0C18" stroke="#8F2A4D" stroke-width="0.8"/><text x="224" y="240" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#E7D2D8">PostgreSQL</text><rect x="275.0" y="224" width="113" height="24" rx="12" fill="#2A0C18" stroke="#8F2A4D" stroke-width="0.8"/><text x="332" y="240" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#E7D2D8">Docker Compose</text><rect x="396.0" y="224" width="48" height="24" rx="12" fill="#2A0C18" stroke="#8F2A4D" stroke-width="0.8"/><text x="420" y="240" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#E7D2D8">JWT</text>
+    
+  <g transform="translate(682, 16)">
+    
+      <g>
+        <polygon points="190,162 312,186 190,210 68,186" fill="#2E0E1B" fill-opacity="0.72" stroke="#6E1A39" stroke-width="1.2"/>
+        <text x="190" y="190" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#F7ECEF">shared Postgres</text>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="4.2s" begin="1.2s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <polygon points="190,120 312,144 190,168 68,144" fill="#2E0E1B" fill-opacity="0.72" stroke="#9F1D4A" stroke-width="1.2"/>
+        <text x="190" y="148" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#F7ECEF">tenant_id = C3</text>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="4.2s" begin="0.8s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <polygon points="190,78 312,102 190,126 68,102" fill="#2E0E1B" fill-opacity="0.72" stroke="#D92662" stroke-width="1.2"/>
+        <text x="190" y="106" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#F7ECEF">tenant_id = B2</text>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="4.2s" begin="0.4s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        <polygon points="190,36 312,60 190,84 68,60" fill="#2E0E1B" fill-opacity="0.72" stroke="#FF4D88" stroke-width="1.2"/>
+        <text x="190" y="64" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#F7ECEF">tenant_id = A1</text>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="4.2s" begin="0.0s" repeatCount="indefinite"/>
+      </g>
+    <text x="190" y="228" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="0.8" fill="#FF9EC0">WHERE tenant_id = :tenant  ·  4-LEVEL JWT / RBAC</text>
+  </g>
+  </g>
+</svg>

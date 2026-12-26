@@ -1,0 +1,285 @@
+{
+  "github_username": "muntaha-shafique",
+  "first_name": "Muntaha",
+  "last_name": "Shafique",
+  "greeting_name": "Developer",
+  "footer_name": "Muntaha Shafique",
+  "terminal_handle": "Muntaha Shafique",
+  "terminal_command": "build --intelligent",
+  "eyebrow_pillars": "AI · ENGINEERING · CREATIVE TECHNOLOGY",
+  "role_line": "AI/ML ENGINEER · FULL-STACK DEVELOPER · CREATIVE TECHNOLOGIST",
+  "tagline": "Engineering intelligence. Designing experiences.",
+  "credentials_left": "B.S. COMPUTER SCIENCE · YOUR UNIVERSITY · CGPA 3.85",
+  "credentials_right": "HACKATHON FINALIST · OPEN SOURCE CONTRIBUTOR",
+  "avatar_path": "",
+  "avatar_monogram": "YN",
+  "orbit_labels": ["LLM", "API", "DATA"],
+
+  "social_links": {
+    "portfolio_label": "Visit Portfolio",
+    "portfolio_url": "https://muntahacode.vercel.app/",
+    "linkedin_label": "Linkedin",
+    "linkedin_url": "https://www.linkedin.com/in/muntahashafiq/",
+    "leetcode_label": "LEETCODE",
+    "leetcode_url": "https://leetcode.com/u/your_leetcode/",
+    "email_label": "Email",
+    "email_url": "muntahashafique6@gmail.com",
+    "video_portfolio_label": "VERCEL.APP",
+    "video_portfolio_url": "https://muntahacode.vercel.app/"
+  },
+
+  "about": {
+    "section_tag": "VOL I · AI",
+    "terminal_lines": [
+      { "cmd": "whoami", "out": "Your Name  ·  AI/ML Engineer  ·  Full-Stack Developer" },
+      { "cmd": "cat education.txt", "out": "B.S. Computer Science  ·  Your University  ·  CGPA 3.85" },
+      { "cmd": "cat experience.txt", "out": "Full-Stack & AI Developer  ·  Your Org  ·  2024 – 2026" },
+      { "cmd": "ls ./shipped", "out": "policyguard-ai   payment-gateway   style-ai   tenant-saas" },
+      { "cmd": "echo $PRINCIPLE", "out": "systems that hold up  ·  AI whose answers can be checked" }
+    ],
+    "cards": [
+      { "label": "PRIMARY LANGUAGE", "title": "Python", "subtitle": "APIs · ML pipelines · automation" },
+      { "label": "WEB & FULL-STACK", "title": "TypeScript", "subtitle": "React · Next.js · Node.js" },
+      { "label": "DRAWN TO", "title": "System Design", "subtitle": "Scalable APIs · clean architecture" }
+    ]
+  },
+
+  "recognition": {
+    "section_tag": "HACKATHONS · ACADEMICS · PROBLEM SOLVING",
+    "featured": [
+      {
+        "watermark": "GRID 7.0",
+        "eyebrow": "NATIONAL · ENGINEERING CHALLENGE",
+        "title": "National Semi-Finalist",
+        "subtitle": "Built an end-to-end scalable solution under pressure"
+      },
+      {
+        "watermark": "100",
+        "eyebrow": "GLOBAL HACKATHON 2026",
+        "title": "Top 100 Team",
+        "subtitle": "Explainable AI assistant shipped in 48 hours"
+      }
+    ],
+    "stats": [
+      { "label": "ACADEMICS", "value": "3.85", "sub": "CGPA · Computer Science" },
+      { "label": "LEETCODE", "value": "400+", "sub": "peak contest rating 1821" },
+      { "label": "GEEKSFORGEEKS", "value": "400+", "sub": "problems solved · top 5%" },
+      { "label": "CODECHEF", "value": "415+", "sub": "problems solved" },
+      { "label": "HACKERRANK", "value": "5★", "sub": "Python · Java · SQL" }
+    ]
+  },
+
+  "projects": [
+    {
+      "index": "01",
+      "meta": "AI · NLP · LLM · 2026",
+      "title": "PolicyGuard AI",
+      "description": "Turns long, dense policy documents into answers you can check.",
+      "built": "LLM Q&A + key-info extraction, 10+ doc types, web/extension/mobile/desktop",
+      "metrics": [
+        { "value": "500+", "label": "policy documents processed" },
+        { "value": "92%", "label": "extraction accuracy" },
+        { "value": "60%", "label": "less manual review time" }
+      ],
+      "tags": ["Python", "NLP", "LLM", "REST API", "8 policy categories"],
+      "diagram": "docs",
+      "diagram_notes": ["1 · key clauses", "2 · risk highlights", "3 · cited line source"],
+      "links": [
+        { "icon": "github", "label": "REPOSITORY", "value": "POLICYGUARD AI", "url": "https://github.com/YOUR_GITHUB_USERNAME/policyguard-ai" }
+      ]
+    },
+    {
+      "index": "02",
+      "meta": "FULL-STACK · FINTECH · 2026",
+      "title": "Payment Gateway",
+      "description": "UPI & card payments on a strict processing → success | failed state machine.",
+      "built": "merchant APIs + hosted checkout; Docker cut setup 70%, latency 40%",
+      "metrics": [
+        { "value": "1,000+", "label": "transactions processed" },
+        { "value": "99.8%", "label": "uptime" },
+        { "value": "3×", "label": "throughput under load" }
+      ],
+      "tags": ["Node.js", "Express", "PostgreSQL", "React", "Docker"],
+      "diagram": "state_machine",
+      "diagram_notes": ["UPI · CARD · HOSTED CHECKOUT", "merchant API key + secret · Luhn validation"],
+      "links": [
+        { "icon": "github", "label": "REPOSITORY", "value": "PAYMENT GATEWAY", "url": "https://github.com/YOUR_GITHUB_USERNAME/payment-gateway" },
+        { "icon": "play", "label": "WATCH", "value": "ARCHITECTURE WALKTHROUGH", "url": "https://github.com/YOUR_GITHUB_USERNAME/payment-gateway#demo" }
+      ]
+    },
+    {
+      "index": "03",
+      "meta": "AI · RECOMMENDER · 2026 · TOP 100",
+      "title": "StarCloset",
+      "title_accent": "Smart Fashion AI",
+      "description": "An explainable AI fashion assistant that understands natural occasion prompts.",
+      "built": "team entry; rules-first recommender that explains every ranking",
+      "metrics": [
+        { "value": "5", "label": "stage pipeline" },
+        { "value": "10", "label": "scoring signals" },
+        { "value": "NLP", "label": "occasion-aware prompts" }
+      ],
+      "tags": ["React 19", "TypeScript", "Go", "PostgreSQL", "Redis", "Gemini"],
+      "diagram": "pipeline",
+      "diagram_prompt": "\"outfit for a wedding\"",
+      "diagram_steps": ["Understand", "Retrieve", "Rank", "Diversify", "Explain"],
+      "diagram_notes": ["occasion · weather · affinity 0.88", "GEMINI OPTIONAL · RULES FIRST"],
+      "links": [
+        { "icon": "rocket", "label": "LIVE DEMO", "value": "STARCLOSET.APP", "url": "https://starcloset.vercel.app" },
+        { "icon": "github", "label": "REPOSITORY", "value": "STARCLOSET", "url": "https://github.com/YOUR_GITHUB_USERNAME/starcloset" }
+      ]
+    },
+    {
+      "index": "04",
+      "meta": "SAAS · SECURITY · 2026",
+      "title": "Multi-Tenant SaaS",
+      "description": "Many organisations, one database, no cross-tenant access.",
+      "built": "tenant_id-scoped middleware, 4-level JWT/RBAC, one-command deploy",
+      "metrics": [
+        { "value": "50+", "label": "concurrent tenants" },
+        { "value": "0", "label": "unauthorised-access incidents" },
+        { "value": "<2 min", "label": "setup, down from 45" }
+      ],
+      "tags": ["Node.js", "React", "PostgreSQL", "Docker Compose", "JWT"],
+      "diagram": "layers",
+      "diagram_notes": ["WHERE tenant_id = :tenant  ·  4-LEVEL JWT / RBAC"],
+      "links": [
+        { "icon": "github", "label": "REPOSITORY", "value": "MULTI-TENANT SAAS", "url": "https://github.com/YOUR_GITHUB_USERNAME/multi-tenant-saas" }
+      ]
+    }
+  ],
+
+  "toolkit": {
+    "section_tag": "LANGUAGES · AI · WEB · DATA · INFRA",
+    "cells": [
+      {
+        "num": "01",
+        "label": "LANGUAGES",
+        "lines": [
+          { "text": "Java", "size": "lg", "badge": "PRIMARY" },
+          { "text": "Python", "size": "lg" },
+          { "text": "C · C++", "size": "md" }
+        ]
+      },
+      {
+        "num": "02",
+        "label": "AI · ML · LLM",
+        "lines": [
+          { "text": "LLMs · NLP", "size": "lg" },
+          { "text": "Machine Learning", "size": "md" },
+          { "text": "Deep Learning", "size": "md" },
+          { "text": "PROMPT ENGINEERING · RAG", "size": "xs" }
+        ]
+      },
+      {
+        "num": "03",
+        "label": "FRONTEND",
+        "lines": [
+          { "text": "React", "size": "lg" },
+          { "text": "JavaScript · TypeScript", "size": "md" },
+          { "text": "HTML · CSS · Tailwind", "size": "sm" }
+        ]
+      },
+      {
+        "num": "04",
+        "label": "BACKEND & APIS",
+        "lines": [
+          { "text": "Node.js · Express", "size": "md" },
+          { "text": "REST APIs · Microservices", "size": "sm" },
+          { "text": "JWT auth · RBAC", "size": "sm" }
+        ]
+      },
+      {
+        "num": "05",
+        "label": "DATA & INFRASTRUCTURE",
+        "lines": [
+          { "text": "PostgreSQL · MongoDB", "size": "md" },
+          { "text": "Docker · Compose · AWS", "size": "sm" },
+          { "text": "MySQL", "size": "sm" },
+          { "text": "INDEXING · NORMALIZATION", "size": "xs" }
+        ]
+      },
+      {
+        "num": "06",
+        "label": "TOOLS & FUNDAMENTALS",
+        "lines": [
+          { "text": "Git · GitHub · Postman", "size": "md" },
+          { "text": "DSA · OS · CN · DBMS · OOP", "size": "sm" },
+          { "text": "Multithreading · System Design", "size": "sm" }
+        ]
+      }
+    ]
+  },
+
+  "github_stats_fallback": {
+    "total_stars": 280,
+    "total_commits": 703,
+    "total_prs": 24,
+    "total_issues": 12,
+    "contributed_to": 9,
+    "contributions_year": 1064,
+    "active_days": 205,
+    "longest_streak": 18,
+    "longest_streak_range": "9 FEB 2026 – 26 FEB 2026",
+    "biggest_day": 32,
+    "biggest_day_date": "16 JAN 2026",
+    "period_label": "DEC 2025 – DEC 2026",
+    "snapshot_date": "24 DEC 2026"
+  },
+
+  "certifications": {
+    "title_main": "Sixteen credentials,",
+    "title_italic": "verified.",
+    "section_tag": "AWS · MONGODB · ORACLE · NPTEL · CISCO",
+    "cards": [
+      {
+        "issuer": "AWS",
+        "dots": 2,
+        "items": ["AWS Certified AI Practitioner", "AWS Academy Graduate —", "Cloud Foundations"]
+      },
+      {
+        "issuer": "NPTEL",
+        "dots": 3,
+        "items": ["Database Management System", "Fundamentals of AI", "Deep Learning"]
+      },
+      {
+        "issuer": "MONGODB",
+        "dots": 1,
+        "items": ["Certified Associate", "Developer"]
+      },
+      {
+        "issuer": "ORACLE",
+        "dots": 2,
+        "items": ["Java Foundations Associate", "Foundations Associate —", "Database"]
+      },
+      {
+        "issuer": "CISCO",
+        "dots": 5,
+        "items": ["HTML · CSS Essentials", "JavaScript Essentials 1 & 2", "Python Essentials 1"]
+      },
+      {
+        "issuer": "GITHUB",
+        "dots": 1,
+        "items": ["GitHub Foundations"]
+      },
+      {
+        "issuer": "PEARSON",
+        "dots": 1,
+        "items": ["IT Specialist —", "HTML and CSS"]
+      },
+      {
+        "issuer": "UDEMY",
+        "dots": 1,
+        "items": ["Microsoft Azure Hands-On", "AZ-900 · AZ-104 · AZ-305"]
+      }
+    ]
+  },
+
+  "footer": {
+    "connect_title": "Let's build something",
+    "connect_italic": "worth explaining.",
+    "section_tag": "OPEN INBOX",
+    "tagline": "Building systems that can explain themselves.",
+    "caption": "ENGINEERING INTELLIGENCE  ·  DESIGNING EXPERIENCES"
+  }
+}
