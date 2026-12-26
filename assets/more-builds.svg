@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="276" viewBox="0 0 1100 276" fill="none">
+  <defs>
+    <linearGradient id="certFrame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3E2618"/>
+      <stop offset="50%" stop-color="#6B4226"/>
+      <stop offset="100%" stop-color="#352014"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="8" width="1080" height="260" rx="18" fill="url(#certFrame)" stroke="#E5A86E" stroke-opacity="0.48" stroke-width="1"/>
+  
+    <rect x="32.0" y="30.0" width="248.5" height="101.0" rx="12" fill="#1B120C" stroke="#8F613D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="50.0" y="54.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" font-weight="700" letter-spacing="1.7" fill="#F2CFA5">JAVASCRIPT</text>
+    <circle cx="264.5" cy="50.0" r="2.6" fill="#F2CFA5" opacity="0.95"/><circle cx="255.5" cy="50.0" r="2.6" fill="#F2CFA5" opacity="0.81"/><circle cx="246.5" cy="50.0" r="2.6" fill="#F2CFA5" opacity="0.67"/>
+    <text x="50.0" y="82.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Glassmorphism</text><text x="50.0" y="99.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Calculator</text><text x="50.0" y="116.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Smooth UI</text>
+    <rect x="294.5" y="30.0" width="248.5" height="101.0" rx="12" fill="#1B120C" stroke="#8F613D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="312.5" y="54.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" font-weight="700" letter-spacing="1.7" fill="#F2CFA5">MOTION UI</text>
+    <circle cx="527.0" cy="50.0" r="2.6" fill="#F2CFA5" opacity="0.95"/><circle cx="518.0" cy="50.0" r="2.6" fill="#F2CFA5" opacity="0.81"/><circle cx="509.0" cy="50.0" r="2.6" fill="#F2CFA5" opacity="0.67"/>
+    <text x="312.5" y="82.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Modern Timer App</text><text x="312.5" y="99.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Circular Countdown</text><text x="312.5" y="116.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Animations</text>
+    <rect x="557.0" y="30.0" width="248.5" height="101.0" rx="12" fill="#1B120C" stroke="#8F613D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="575.0" y="54.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" font-weight="700" letter-spacing="1.7" fill="#F2CFA5">CREATIVE CODING</text>
+    <circle cx="789.5" cy="50.0" r="2.6" fill="#F2CFA5" opacity="0.95"/><circle cx="780.5" cy="50.0" r="2.6" fill="#F2CFA5" opacity="0.81"/>
+    <text x="575.0" y="82.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Particle Portrait</text><text x="575.0" y="99.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Interactive Canvas</text>
+    <rect x="819.5" y="30.0" width="248.5" height="101.0" rx="12" fill="#1B120C" stroke="#8F613D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="837.5" y="54.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" font-weight="700" letter-spacing="1.7" fill="#F2CFA5">AI SAAS</text>
+    <circle cx="1052.0" cy="50.0" r="2.6" fill="#F2CFA5" opacity="0.95"/><circle cx="1043.0" cy="50.0" r="2.6" fill="#F2CFA5" opacity="0.81"/><circle cx="1034.0" cy="50.0" r="2.6" fill="#F2CFA5" opacity="0.67"/>
+    <text x="837.5" y="82.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Nexus AI SaaS</text><text x="837.5" y="99.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Live Demo Chat</text><text x="837.5" y="116.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Dashboard UI</text>
+    <rect x="32.0" y="145.0" width="248.5" height="101.0" rx="12" fill="#1B120C" stroke="#8F613D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="50.0" y="169.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" font-weight="700" letter-spacing="1.7" fill="#F2CFA5">E-COMMERCE</text>
+    <circle cx="264.5" cy="165.0" r="2.6" fill="#F2CFA5" opacity="0.95"/><circle cx="255.5" cy="165.0" r="2.6" fill="#F2CFA5" opacity="0.81"/>
+    <text x="50.0" y="197.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Toyo Toys Website</text><text x="50.0" y="214.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Bootstrap Store</text>
+    <rect x="294.5" y="145.0" width="248.5" height="101.0" rx="12" fill="#1B120C" stroke="#8F613D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="312.5" y="169.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" font-weight="700" letter-spacing="1.7" fill="#F2CFA5">SHOWROOM</text>
+    <circle cx="527.0" cy="165.0" r="2.6" fill="#F2CFA5" opacity="0.95"/><circle cx="518.0" cy="165.0" r="2.6" fill="#F2CFA5" opacity="0.81"/>
+    <text x="312.5" y="197.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">DriveX Motors</text><text x="312.5" y="214.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Luxury Car UI</text>
+    <rect x="557.0" y="145.0" width="248.5" height="101.0" rx="12" fill="#1B120C" stroke="#8F613D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="575.0" y="169.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" font-weight="700" letter-spacing="1.7" fill="#F2CFA5">STARTUP</text>
+    <circle cx="789.5" cy="165.0" r="2.6" fill="#F2CFA5" opacity="0.95"/>
+    <text x="575.0" y="197.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Founder &amp; CEO</text><text x="575.0" y="214.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">at Indie</text>
+    <rect x="819.5" y="145.0" width="248.5" height="101.0" rx="12" fill="#1B120C" stroke="#8F613D" stroke-opacity="0.82" stroke-width="0.9"/>
+    <text x="837.5" y="169.0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" font-weight="700" letter-spacing="1.7" fill="#F2CFA5">GITHUB</text>
+    <circle cx="1052.0" cy="165.0" r="2.6" fill="#F2CFA5" opacity="0.95"/><circle cx="1043.0" cy="165.0" r="2.6" fill="#F2CFA5" opacity="0.81"/><circle cx="1034.0" cy="165.0" r="2.6" fill="#F2CFA5" opacity="0.67"/><circle cx="1025.0" cy="165.0" r="2.6" fill="#F2CFA5" opacity="0.53"/>
+    <text x="837.5" y="197.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">38 Public Repos</text><text x="837.5" y="214.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.6" font-weight="600" fill="#F7EFE6">Profile README</text>
+</svg>

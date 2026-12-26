@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="279" height="34" viewBox="0 0 279 34" fill="none">
+  <defs>
+    <linearGradient id="valBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8C532B"/>
+      <stop offset="100%" stop-color="#B8763F"/>
+    </linearGradient>
+    <clipPath id="btnClip">
+      <rect x="0.75" y="0.75" width="277.5" height="32.5" rx="7"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#btnClip)">
+    <rect x="0" y="0" width="122" height="34" fill="#1E130D"/>
+    <rect x="122" y="0" width="157" height="34" fill="url(#valBg)"/>
+    <line x1="122" y1="0" x2="122" y2="34" stroke="#F2CFA5" stroke-opacity="0.35" stroke-width="0.9"/>
+    <path transform="translate(13,10) scale(0.86)" fill="#F2CFA5" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+    <text x="33" y="21.2" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.9" fill="#DFCCB8">REPOSITORY</text>
+    <text x="200.5" y="21.2" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.9" fill="#FFF9F2">MUNTAHA-PORTFOLIO</text>
+  </g>
+  <rect x="0.75" y="0.75" width="277.5" height="32.5" rx="7" stroke="#8F613D" stroke-width="1"/>
+</svg>

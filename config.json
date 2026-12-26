@@ -2,284 +2,283 @@
   "github_username": "muntaha-shafique",
   "first_name": "Muntaha",
   "last_name": "Shafique",
-  "greeting_name": "Developer",
+  "greeting_name": "Muntaha",
   "footer_name": "Muntaha Shafique",
-  "terminal_handle": "Muntaha Shafique",
-  "terminal_command": "build --intelligent",
-  "eyebrow_pillars": "AI · ENGINEERING · CREATIVE TECHNOLOGY",
-  "role_line": "AI/ML ENGINEER · FULL-STACK DEVELOPER · CREATIVE TECHNOLOGIST",
-  "tagline": "Engineering intelligence. Designing experiences.",
-  "credentials_left": "B.S. COMPUTER SCIENCE · YOUR UNIVERSITY · CGPA 3.85",
-  "credentials_right": "HACKATHON FINALIST · OPEN SOURCE CONTRIBUTOR",
+  "terminal_handle": "muntaha",
+  "terminal_command": "craft --modern-web",
+  "eyebrow_pillars": "FOUNDER · FULL-STACK · UI/UX · GEN AI",
+  "role_line": "FOUNDER & CEO AT INDIE · FULL-STACK DEVELOPER · UI/UX DESIGNER",
+  "tagline": "Building modern web experiences that feel effortless.",
+  "credentials_left": "SOFTWARE ENGINEERING STUDENT · KARACHI, PAKISTAN",
+  "credentials_right": "38 PUBLIC REPOSITORIES · SHE / HER",
   "avatar_path": "",
-  "avatar_monogram": "YN",
-  "orbit_labels": ["LLM", "API", "DATA"],
+  "avatar_monogram": "MS",
+  "orbit_labels": ["WEB", "UI/UX", "GEN AI"],
 
-  "social_links": {
-    "portfolio_label": "Visit Portfolio",
-    "portfolio_url": "https://muntahacode.vercel.app/",
-    "linkedin_label": "Linkedin",
-    "linkedin_url": "https://www.linkedin.com/in/muntahashafiq/",
-    "leetcode_label": "LEETCODE",
-    "leetcode_url": "https://leetcode.com/u/your_leetcode/",
-    "email_label": "Email",
-    "email_url": "muntahashafique6@gmail.com",
-    "video_portfolio_label": "VERCEL.APP",
-    "video_portfolio_url": "https://muntahacode.vercel.app/"
-  },
+  "social_links": [
+    { "label": "LINKEDIN", "value": "MUNTAHA SHAFIQUE", "url": "https://www.linkedin.com/in/muntaha-shafiq-2830213a8/", "icon": "linkedin" },
+    { "label": "PORTFOLIO", "value": "MUNTAHA-PORTFOLIO", "url": "https://github.com/muntaha-shafique/muntaha-portfolio", "icon": "globe" },
+    { "label": "GITHUB", "value": "MUNTAHA-SHAFIQUE", "url": "https://github.com/muntaha-shafique", "icon": "github" },
+    { "label": "REPOSITORIES", "value": "38 PUBLIC BUILDS", "url": "https://github.com/muntaha-shafique?tab=repositories", "icon": "code" }
+  ],
 
   "about": {
-    "section_tag": "VOL I · AI",
+    "section_tag": "KARACHI · PAKISTAN",
     "terminal_lines": [
-      { "cmd": "whoami", "out": "Your Name  ·  AI/ML Engineer  ·  Full-Stack Developer" },
-      { "cmd": "cat education.txt", "out": "B.S. Computer Science  ·  Your University  ·  CGPA 3.85" },
-      { "cmd": "cat experience.txt", "out": "Full-Stack & AI Developer  ·  Your Org  ·  2024 – 2026" },
-      { "cmd": "ls ./shipped", "out": "policyguard-ai   payment-gateway   style-ai   tenant-saas" },
-      { "cmd": "echo $PRINCIPLE", "out": "systems that hold up  ·  AI whose answers can be checked" }
+      { "cmd": "whoami", "out": "Muntaha Shafique  ·  Founder & CEO at Indie" },
+      { "cmd": "cat role.txt", "out": "Full-Stack Developer  ·  UI/UX Designer  ·  SE Student" },
+      { "cmd": "cat focus.txt", "out": "Modern Web Experiences  ·  Design Systems  ·  Generative AI" },
+      { "cmd": "ls ./shipped", "out": "muntaha-portfolio  nexus-ai-saas  drivex-motors  toyo-toys" },
+      { "cmd": "echo $PRINCIPLE", "out": "clean interfaces  ·  smooth motion  ·  built for real users" }
     ],
     "cards": [
-      { "label": "PRIMARY LANGUAGE", "title": "Python", "subtitle": "APIs · ML pipelines · automation" },
-      { "label": "WEB & FULL-STACK", "title": "TypeScript", "subtitle": "React · Next.js · Node.js" },
-      { "label": "DRAWN TO", "title": "System Design", "subtitle": "Scalable APIs · clean architecture" }
+      { "label": "LEADERSHIP", "title": "Founder & CEO", "subtitle": "Building Indie from the ground up" },
+      { "label": "CRAFT & DESIGN", "title": "UI/UX & Web", "subtitle": "Responsive · animated · user-first" },
+      { "label": "EXPLORING", "title": "Generative AI", "subtitle": "AI SaaS · creative web apps" }
     ]
   },
 
   "recognition": {
-    "section_tag": "HACKATHONS · ACADEMICS · PROBLEM SOLVING",
+    "section_tag": "BUILDING · DESIGNING · SHIPPING",
     "featured": [
       {
-        "watermark": "GRID 7.0",
-        "eyebrow": "NATIONAL · ENGINEERING CHALLENGE",
-        "title": "National Semi-Finalist",
-        "subtitle": "Built an end-to-end scalable solution under pressure"
+        "watermark": "INDIE",
+        "eyebrow": "LEADERSHIP · STARTUP",
+        "title": "Founder & CEO at Indie",
+        "subtitle": "Driving product vision, UI/UX design & modern web experiences"
       },
       {
-        "watermark": "100",
-        "eyebrow": "GLOBAL HACKATHON 2026",
-        "title": "Top 100 Team",
-        "subtitle": "Explainable AI assistant shipped in 48 hours"
+        "watermark": "38",
+        "eyebrow": "GITHUB · OPEN SOURCE",
+        "title": "38 Public Repositories",
+        "subtitle": "Consistent builder across web apps, AI SaaS & creative UI"
       }
     ],
     "stats": [
-      { "label": "ACADEMICS", "value": "3.85", "sub": "CGPA · Computer Science" },
-      { "label": "LEETCODE", "value": "400+", "sub": "peak contest rating 1821" },
-      { "label": "GEEKSFORGEEKS", "value": "400+", "sub": "problems solved · top 5%" },
-      { "label": "CODECHEF", "value": "415+", "sub": "problems solved" },
-      { "label": "HACKERRANK", "value": "5★", "sub": "Python · Java · SQL" }
+      { "label": "REPOSITORIES", "value": "38", "sub": "public projects shipped" },
+      { "label": "CONTRIBS", "value": "47", "sub": "last year on GitHub" },
+      { "label": "BEST DAY", "value": "12", "sub": "commits · May 27" },
+      { "label": "BASE", "value": "PK", "sub": "Karachi, Pakistan" },
+      { "label": "DEGREE", "value": "SE", "sub": "Software Engineering" }
     ]
   },
 
   "projects": [
     {
       "index": "01",
-      "meta": "AI · NLP · LLM · 2026",
-      "title": "PolicyGuard AI",
-      "description": "Turns long, dense policy documents into answers you can check.",
-      "built": "LLM Q&A + key-info extraction, 10+ doc types, web/extension/mobile/desktop",
+      "meta": "PORTFOLIO · CREATIVE · GEN AI",
+      "title": "Muntaha Portfolio",
+      "description": "Personal portfolio showcasing projects, skills, and creative work in web & Gen AI.",
+      "built": "responsive editorial layout, smooth animations, curated project showcase",
       "metrics": [
-        { "value": "500+", "label": "policy documents processed" },
-        { "value": "92%", "label": "extraction accuracy" },
-        { "value": "60%", "label": "less manual review time" }
+        { "value": "HTML/CSS", "label": "clean semantic foundation" },
+        { "value": "Gen AI", "label": "creative project showcase" },
+        { "value": "100%", "label": "responsive across devices" }
       ],
-      "tags": ["Python", "NLP", "LLM", "REST API", "8 policy categories"],
+      "tags": ["HTML", "CSS", "JavaScript", "UI/UX", "Generative AI"],
       "diagram": "docs",
-      "diagram_notes": ["1 · key clauses", "2 · risk highlights", "3 · cited line source"],
+      "diagram_notes": ["1 · featured builds", "2 · skills & craft", "3 · Gen AI showcase"],
       "links": [
-        { "icon": "github", "label": "REPOSITORY", "value": "POLICYGUARD AI", "url": "https://github.com/YOUR_GITHUB_USERNAME/policyguard-ai" }
+        { "icon": "github", "label": "REPOSITORY", "value": "MUNTAHA-PORTFOLIO", "url": "https://github.com/muntaha-shafique/muntaha-portfolio" }
       ]
     },
     {
       "index": "02",
-      "meta": "FULL-STACK · FINTECH · 2026",
-      "title": "Payment Gateway",
-      "description": "UPI & card payments on a strict processing → success | failed state machine.",
-      "built": "merchant APIs + hosted checkout; Docker cut setup 70%, latency 40%",
+      "meta": "AI · SAAS · DASHBOARD",
+      "title": "Nexus AI SaaS",
+      "description": "AI SaaS landing page featuring live demo chat, authentication & modern dashboard.",
+      "built": "interactive chat flow, auth UI screens, clean SaaS product architecture",
       "metrics": [
-        { "value": "1,000+", "label": "transactions processed" },
-        { "value": "99.8%", "label": "uptime" },
-        { "value": "3×", "label": "throughput under load" }
+        { "value": "Chat", "label": "interactive live demo UI" },
+        { "value": "Auth", "label": "sign-in & onboarding flow" },
+        { "value": "UI/UX", "label": "conversion-focused dashboard" }
       ],
-      "tags": ["Node.js", "Express", "PostgreSQL", "React", "Docker"],
+      "tags": ["HTML", "CSS", "JavaScript", "AI SaaS", "Dashboard"],
       "diagram": "state_machine",
-      "diagram_notes": ["UPI · CARD · HOSTED CHECKOUT", "merchant API key + secret · Luhn validation"],
+      "diagram_nodes": ["visitor", "DASHBOARD", "demo chat"],
+      "diagram_notes": ["LANDING · LIVE CHAT · AUTH", "AI SaaS product journey · clean UX"],
       "links": [
-        { "icon": "github", "label": "REPOSITORY", "value": "PAYMENT GATEWAY", "url": "https://github.com/YOUR_GITHUB_USERNAME/payment-gateway" },
-        { "icon": "play", "label": "WATCH", "value": "ARCHITECTURE WALKTHROUGH", "url": "https://github.com/YOUR_GITHUB_USERNAME/payment-gateway#demo" }
+        { "icon": "github", "label": "REPOSITORY", "value": "NEXUS-AI-SAAS", "url": "https://github.com/muntaha-shafique/nexus-ai-saas" }
       ]
     },
     {
       "index": "03",
-      "meta": "AI · RECOMMENDER · 2026 · TOP 100",
-      "title": "StarCloset",
-      "title_accent": "Smart Fashion AI",
-      "description": "An explainable AI fashion assistant that understands natural occasion prompts.",
-      "built": "team entry; rules-first recommender that explains every ranking",
+      "meta": "AUTOMOTIVE · SHOWROOM · UI/UX",
+      "title": "DriveX Motors",
+      "title_accent": "Luxury Showroom",
+      "description": "Modern car showroom website with luxury UI, interactive listings & smooth motion.",
+      "built": "editorial showcase cards, responsive grid layout, polished visual hierarchy",
       "metrics": [
-        { "value": "5", "label": "stage pipeline" },
-        { "value": "10", "label": "scoring signals" },
-        { "value": "NLP", "label": "occasion-aware prompts" }
+        { "value": "Luxury", "label": "automotive visual design" },
+        { "value": "Smooth", "label": "micro-interactions & motion" },
+        { "value": "Mobile", "label": "fully responsive layout" }
       ],
-      "tags": ["React 19", "TypeScript", "Go", "PostgreSQL", "Redis", "Gemini"],
+      "tags": ["HTML", "CSS", "JavaScript", "Responsive", "Animations"],
       "diagram": "pipeline",
-      "diagram_prompt": "\"outfit for a wedding\"",
-      "diagram_steps": ["Understand", "Retrieve", "Rank", "Diversify", "Explain"],
-      "diagram_notes": ["occasion · weather · affinity 0.88", "GEMINI OPTIONAL · RULES FIRST"],
+      "diagram_prompt": "\"find your dream ride\"",
+      "diagram_steps": ["Browse", "Explore", "Compare", "Animate", "Reserve"],
+      "diagram_notes": ["luxury listings · smooth motion · responsive"],
+      "diagram_subnote": "MODERN SHOWROOM · CLEAN UI",
       "links": [
-        { "icon": "rocket", "label": "LIVE DEMO", "value": "STARCLOSET.APP", "url": "https://starcloset.vercel.app" },
-        { "icon": "github", "label": "REPOSITORY", "value": "STARCLOSET", "url": "https://github.com/YOUR_GITHUB_USERNAME/starcloset" }
+        { "icon": "github", "label": "REPOSITORY", "value": "DRIVEX-MOTORS-SHOWROOM", "url": "https://github.com/muntaha-shafique/drivex-motors-showroom" }
       ]
     },
     {
       "index": "04",
-      "meta": "SAAS · SECURITY · 2026",
-      "title": "Multi-Tenant SaaS",
-      "description": "Many organisations, one database, no cross-tenant access.",
-      "built": "tenant_id-scoped middleware, 4-level JWT/RBAC, one-command deploy",
+      "meta": "E-COMMERCE · BOOTSTRAP · WEB",
+      "title": "Toyo Toys",
+      "title_accent": "Store Website",
+      "description": "Responsive toy store website built with HTML, CSS, Bootstrap, and JavaScript.",
+      "built": "structured storefront sections, category grid, cross-device Bootstrap layout",
       "metrics": [
-        { "value": "50+", "label": "concurrent tenants" },
-        { "value": "0", "label": "unauthorised-access incidents" },
-        { "value": "<2 min", "label": "setup, down from 45" }
+        { "value": "Grid", "label": "Bootstrap responsive UI" },
+        { "value": "JS", "label": "interactive store flows" },
+        { "value": "Fast", "label": "lightweight static frontend" }
       ],
-      "tags": ["Node.js", "React", "PostgreSQL", "Docker Compose", "JWT"],
+      "tags": ["HTML", "CSS", "Bootstrap", "JavaScript", "E-Commerce"],
       "diagram": "layers",
-      "diagram_notes": ["WHERE tenant_id = :tenant  ·  4-LEVEL JWT / RBAC"],
+      "diagram_layers": ["UI & Storefront", "Bootstrap Grid", "JS Interactivity", "HTML5 & CSS3"],
+      "diagram_notes": ["RESPONSIVE LAYOUT  ·  CLEAN STOREFRONT"],
       "links": [
-        { "icon": "github", "label": "REPOSITORY", "value": "MULTI-TENANT SAAS", "url": "https://github.com/YOUR_GITHUB_USERNAME/multi-tenant-saas" }
+        { "icon": "github", "label": "REPOSITORY", "value": "TOYO-TOYS-WEBSITE", "url": "https://github.com/muntaha-shafique/toyo-toys-website" }
       ]
     }
   ],
 
   "toolkit": {
-    "section_tag": "LANGUAGES · AI · WEB · DATA · INFRA",
+    "section_tag": "WEB · DESIGN · AI · WORKFLOW",
     "cells": [
       {
         "num": "01",
-        "label": "LANGUAGES",
+        "label": "FRONTEND CORE",
         "lines": [
-          { "text": "Java", "size": "lg", "badge": "PRIMARY" },
-          { "text": "Python", "size": "lg" },
-          { "text": "C · C++", "size": "md" }
+          { "text": "HTML · CSS", "size": "lg", "badge": "CORE" },
+          { "text": "JavaScript", "size": "lg" },
+          { "text": "Bootstrap · Modern UI", "size": "sm" }
         ]
       },
       {
         "num": "02",
-        "label": "AI · ML · LLM",
+        "label": "AI & EXPLORATION",
         "lines": [
-          { "text": "LLMs · NLP", "size": "lg" },
-          { "text": "Machine Learning", "size": "md" },
-          { "text": "Deep Learning", "size": "md" },
-          { "text": "PROMPT ENGINEERING · RAG", "size": "xs" }
+          { "text": "Generative AI", "size": "lg" },
+          { "text": "AI SaaS Interfaces", "size": "md" },
+          { "text": "Python", "size": "md" },
+          { "text": "CREATIVE AI WORKFLOWS", "size": "xs" }
         ]
       },
       {
         "num": "03",
-        "label": "FRONTEND",
+        "label": "UI / UX DESIGN",
         "lines": [
-          { "text": "React", "size": "lg" },
-          { "text": "JavaScript · TypeScript", "size": "md" },
-          { "text": "HTML · CSS · Tailwind", "size": "sm" }
+          { "text": "UI/UX Design", "size": "lg" },
+          { "text": "Glassmorphism & Motion", "size": "md" },
+          { "text": "Responsive Systems", "size": "sm" }
         ]
       },
       {
         "num": "04",
-        "label": "BACKEND & APIS",
+        "label": "PRODUCT BUILDING",
         "lines": [
-          { "text": "Node.js · Express", "size": "md" },
-          { "text": "REST APIs · Microservices", "size": "sm" },
-          { "text": "JWT auth · RBAC", "size": "sm" }
+          { "text": "Full-Stack Mindset", "size": "md" },
+          { "text": "Landing Pages & Dashboards", "size": "sm" },
+          { "text": "Auth Flows · Live Demos", "size": "sm" }
         ]
       },
       {
         "num": "05",
-        "label": "DATA & INFRASTRUCTURE",
+        "label": "TOOLS & WORKFLOW",
         "lines": [
-          { "text": "PostgreSQL · MongoDB", "size": "md" },
-          { "text": "Docker · Compose · AWS", "size": "sm" },
-          { "text": "MySQL", "size": "sm" },
-          { "text": "INDEXING · NORMALIZATION", "size": "xs" }
+          { "text": "Git · GitHub", "size": "md" },
+          { "text": "GitHub Actions", "size": "sm" },
+          { "text": "VS Code · DevTools", "size": "sm" },
+          { "text": "CONTINUOUS SHIPPING", "size": "xs" }
         ]
       },
       {
         "num": "06",
-        "label": "TOOLS & FUNDAMENTALS",
+        "label": "FOUNDATIONS",
         "lines": [
-          { "text": "Git · GitHub · Postman", "size": "md" },
-          { "text": "DSA · OS · CN · DBMS · OOP", "size": "sm" },
-          { "text": "Multithreading · System Design", "size": "sm" }
+          { "text": "Software Engineering", "size": "md" },
+          { "text": "Problem Solving · OOP", "size": "sm" },
+          { "text": "Clean Semantic Code", "size": "sm" }
         ]
       }
     ]
   },
 
   "github_stats_fallback": {
-    "total_stars": 280,
-    "total_commits": 703,
-    "total_prs": 24,
-    "total_issues": 12,
-    "contributed_to": 9,
-    "contributions_year": 1064,
-    "active_days": 205,
-    "longest_streak": 18,
-    "longest_streak_range": "9 FEB 2026 – 26 FEB 2026",
-    "biggest_day": 32,
-    "biggest_day_date": "16 JAN 2026",
+    "total_repos": 38,
+    "followers": 2,
+    "total_stars": 0,
+    "total_commits": 47,
+    "total_prs": 0,
+    "total_issues": 0,
+    "contributed_to": 2,
+    "contributions_year": 47,
+    "active_days": 14,
+    "longest_streak": 2,
+    "longest_streak_range": "27 MAY 2026 – 28 MAY 2026",
+    "biggest_day": 12,
+    "biggest_day_date": "27 MAY 2026",
     "period_label": "DEC 2025 – DEC 2026",
-    "snapshot_date": "24 DEC 2026"
+    "snapshot_date": "26 DEC 2026"
   },
 
-  "certifications": {
-    "title_main": "Sixteen credentials,",
-    "title_italic": "verified.",
-    "section_tag": "AWS · MONGODB · ORACLE · NPTEL · CISCO",
+  "more_builds": {
+    "eyebrow": "MORE BUILDS",
+    "title_main": "Experiments &",
+    "title_italic": "creative lab.",
+    "section_tag": "REPOSITORIES · UI CRAFT · MOTION",
     "cards": [
       {
-        "issuer": "AWS",
-        "dots": 2,
-        "items": ["AWS Certified AI Practitioner", "AWS Academy Graduate —", "Cloud Foundations"]
-      },
-      {
-        "issuer": "NPTEL",
+        "issuer": "JAVASCRIPT",
         "dots": 3,
-        "items": ["Database Management System", "Fundamentals of AI", "Deep Learning"]
+        "items": ["Glassmorphism", "Calculator", "Smooth UI"]
       },
       {
-        "issuer": "MONGODB",
-        "dots": 1,
-        "items": ["Certified Associate", "Developer"]
+        "issuer": "MOTION UI",
+        "dots": 3,
+        "items": ["Modern Timer App", "Circular Countdown", "Animations"]
       },
       {
-        "issuer": "ORACLE",
+        "issuer": "CREATIVE CODING",
         "dots": 2,
-        "items": ["Java Foundations Associate", "Foundations Associate —", "Database"]
+        "items": ["Particle Portrait", "Interactive Canvas"]
       },
       {
-        "issuer": "CISCO",
-        "dots": 5,
-        "items": ["HTML · CSS Essentials", "JavaScript Essentials 1 & 2", "Python Essentials 1"]
+        "issuer": "AI SAAS",
+        "dots": 3,
+        "items": ["Nexus AI SaaS", "Live Demo Chat", "Dashboard UI"]
+      },
+      {
+        "issuer": "E-COMMERCE",
+        "dots": 2,
+        "items": ["Toyo Toys Website", "Bootstrap Store"]
+      },
+      {
+        "issuer": "SHOWROOM",
+        "dots": 2,
+        "items": ["DriveX Motors", "Luxury Car UI"]
+      },
+      {
+        "issuer": "STARTUP",
+        "dots": 1,
+        "items": ["Founder & CEO", "at Indie"]
       },
       {
         "issuer": "GITHUB",
-        "dots": 1,
-        "items": ["GitHub Foundations"]
-      },
-      {
-        "issuer": "PEARSON",
-        "dots": 1,
-        "items": ["IT Specialist —", "HTML and CSS"]
-      },
-      {
-        "issuer": "UDEMY",
-        "dots": 1,
-        "items": ["Microsoft Azure Hands-On", "AZ-900 · AZ-104 · AZ-305"]
+        "dots": 4,
+        "items": ["38 Public Repos", "Profile README"]
       }
     ]
   },
 
   "footer": {
     "connect_title": "Let's build something",
-    "connect_italic": "worth explaining.",
-    "section_tag": "OPEN INBOX",
-    "tagline": "Building systems that can explain themselves.",
-    "caption": "ENGINEERING INTELLIGENCE  ·  DESIGNING EXPERIENCES"
+    "connect_italic": "worth remembering.",
+    "section_tag": "OPEN TO COLLAB",
+    "tagline": "Designing modern web experiences with warmth and precision.",
+    "caption": "FOUNDER & CEO AT INDIE  ·  FULL-STACK  ·  UI/UX DESIGN"
   }
 }

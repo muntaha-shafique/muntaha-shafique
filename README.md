@@ -1,14 +1,14 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="./assets/hero-banner.svg" width="100%" alt="Your Name — Burgundy Editorial Profile"/>
+<img src="./assets/hero-banner.svg" width="100%" alt="Muntaha Shafique — Espresso Editorial Profile"/>
 
-<br/>
+<br/><br/>
 
 <p align="center">
-  <a href="https://yourname.github.io" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-YOURNAME.GITHUB.IO-D41E5C?style=flat-square&labelColor=240B14&color=D41E5C&logo=globe&logoColor=F7ECEF" alt="PORTFOLIO: YOURNAME.GITHUB.IO" height="28"/></a> <a href="https://linkedin.com/in/your-linkedin" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-YOUR--LINKEDIN-D41E5C?style=flat-square&labelColor=240B14&color=D41E5C&logo=linkedin&logoColor=F7ECEF" alt="LINKEDIN: YOUR-LINKEDIN" height="28"/></a>
+  <a href="https://www.linkedin.com/in/muntaha-shafiq-2830213a8/" target="_blank"><img src="./assets/btn-social-1.svg" alt="LINKEDIN: MUNTAHA SHAFIQUE" height="32"/></a> &nbsp; <a href="https://github.com/muntaha-shafique/muntaha-portfolio" target="_blank"><img src="./assets/btn-social-2.svg" alt="PORTFOLIO: MUNTAHA-PORTFOLIO" height="32"/></a>
   <br/>
-  <a href="https://leetcode.com/u/your_leetcode/" target="_blank"><img src="https://img.shields.io/badge/LEETCODE-YOUR__LEETCODE-D41E5C?style=flat-square&labelColor=240B14&color=D41E5C&logo=leetcode&logoColor=F7ECEF" alt="LEETCODE: YOUR_LEETCODE" height="28"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://img.shields.io/badge/EMAIL-YOU%40EXAMPLE.COM-D41E5C?style=flat-square&labelColor=240B14&color=D41E5C&logo=gmail&logoColor=F7ECEF" alt="EMAIL: YOU@EXAMPLE.COM" height="28"/></a>
+  <a href="https://github.com/muntaha-shafique" target="_blank"><img src="./assets/btn-social-3.svg" alt="GITHUB: MUNTAHA-SHAFIQUE" height="32"/></a> &nbsp; <a href="https://github.com/muntaha-shafique?tab=repositories" target="_blank"><img src="./assets/btn-social-4.svg" alt="REPOSITORIES: 38 PUBLIC BUILDS" height="32"/></a>
 </p>
 
 <!-- 01 · ABOUT -->
@@ -16,38 +16,38 @@
 <img src="./assets/section-01-header.svg" width="100%" alt="01 About"/>
 <img src="./assets/about-bento.svg" width="100%" alt="About terminal and focus areas"/>
 
-<!-- 02 · RECOGNITION -->
+<!-- 02 · HIGHLIGHTS -->
 <br/>
-<img src="./assets/section-02-header.svg" width="100%" alt="02 Recognition"/>
-<img src="./assets/recognition-board.svg" width="100%" alt="Recognition and stats"/>
+<img src="./assets/section-02-header.svg" width="100%" alt="02 Highlights"/>
+<img src="./assets/recognition-board.svg" width="100%" alt="Highlights and stats"/>
 
 <!-- 03 · SELECTED WORK -->
 <br/>
 <img src="./assets/section-03-header.svg" width="100%" alt="03 Selected Work"/>
 
 <p align="center">
-  <img src="./assets/project-01.svg" width="100%" alt="PolicyGuard AI"/>
+  <img src="./assets/project-01.svg" width="100%" alt="Muntaha Portfolio"/>
 </p>
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/policyguard-ai" target="_blank"><img src="https://img.shields.io/badge/REPOSITORY-POLICYGUARD%2520AI-D41E5C?style=flat-square&labelColor=240B14&color=D41E5C&logo=github&logoColor=F7ECEF" alt="REPOSITORY: POLICYGUARD AI" height="28"/></a>
+  <a href="https://github.com/muntaha-shafique/muntaha-portfolio" target="_blank"><img src="./assets/btn-proj-01-1.svg" alt="REPOSITORY: MUNTAHA-PORTFOLIO" height="32"/></a>
 </p>
 <p align="center">
-  <img src="./assets/project-02.svg" width="100%" alt="Payment Gateway"/>
+  <img src="./assets/project-02.svg" width="100%" alt="Nexus AI SaaS"/>
 </p>
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/payment-gateway" target="_blank"><img src="https://img.shields.io/badge/REPOSITORY-PAYMENT%2520GATEWAY-D41E5C?style=flat-square&labelColor=240B14&color=D41E5C&logo=github&logoColor=F7ECEF" alt="REPOSITORY: PAYMENT GATEWAY" height="28"/></a> <a href="https://github.com/YOUR_GITHUB_USERNAME/payment-gateway#demo" target="_blank"><img src="https://img.shields.io/badge/WATCH-ARCHITECTURE%2520WALKTHROUGH-D41E5C?style=flat-square&labelColor=240B14&color=D41E5C&logo=play&logoColor=F7ECEF" alt="WATCH: ARCHITECTURE WALKTHROUGH" height="28"/></a>
+  <a href="https://github.com/muntaha-shafique/nexus-ai-saas" target="_blank"><img src="./assets/btn-proj-02-1.svg" alt="REPOSITORY: NEXUS-AI-SAAS" height="32"/></a>
 </p>
 <p align="center">
-  <img src="./assets/project-03.svg" width="100%" alt="StarCloset"/>
+  <img src="./assets/project-03.svg" width="100%" alt="DriveX Motors"/>
 </p>
 <p align="center">
-  <a href="https://starcloset.vercel.app" target="_blank"><img src="https://img.shields.io/badge/LIVE%2520DEMO-STARCLOSET.APP-D41E5C?style=flat-square&labelColor=240B14&color=D41E5C&logo=rocket&logoColor=F7ECEF" alt="LIVE DEMO: STARCLOSET.APP" height="28"/></a> <a href="https://github.com/YOUR_GITHUB_USERNAME/starcloset" target="_blank"><img src="https://img.shields.io/badge/REPOSITORY-STARCLOSET-D41E5C?style=flat-square&labelColor=240B14&color=D41E5C&logo=github&logoColor=F7ECEF" alt="REPOSITORY: STARCLOSET" height="28"/></a>
+  <a href="https://github.com/muntaha-shafique/drivex-motors-showroom" target="_blank"><img src="./assets/btn-proj-03-1.svg" alt="REPOSITORY: DRIVEX-MOTORS-SHOWROOM" height="32"/></a>
 </p>
 <p align="center">
-  <img src="./assets/project-04.svg" width="100%" alt="Multi-Tenant SaaS"/>
+  <img src="./assets/project-04.svg" width="100%" alt="Toyo Toys"/>
 </p>
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/multi-tenant-saas" target="_blank"><img src="https://img.shields.io/badge/REPOSITORY-MULTI--TENANT%2520SAAS-D41E5C?style=flat-square&labelColor=240B14&color=D41E5C&logo=github&logoColor=F7ECEF" alt="REPOSITORY: MULTI-TENANT SAAS" height="28"/></a>
+  <a href="https://github.com/muntaha-shafique/toyo-toys-website" target="_blank"><img src="./assets/btn-proj-04-1.svg" alt="REPOSITORY: TOYO-TOYS-WEBSITE" height="32"/></a>
 </p>
 
 <!-- 04 · TOOLKIT -->
@@ -58,27 +58,27 @@
 <!-- 05 · COMMIT LOG -->
 <br/>
 <img src="./assets/section-05-header.svg" width="100%" alt="05 Commit Log"/>
-<img src="./assets/contribution-snake.svg" width="100%" alt="Animated burgundy GitHub contribution calendar"/>
+<img src="./assets/contribution-snake.svg" width="100%" alt="Animated espresso-brown GitHub contribution calendar"/>
 
 <br/>
 <p align="center">
   <img src="./assets/github-stats.svg" width="52%" alt="GitHub at a glance"/>
 </p>
 
-<!-- 06 · CERTIFICATIONS -->
+<!-- 06 · MORE BUILDS -->
 <br/>
-<img src="./assets/section-06-header.svg" width="100%" alt="06 Certifications"/>
-<img src="./assets/certifications.svg" width="100%" alt="Verified Certifications Grid"/>
+<img src="./assets/section-06-header.svg" width="100%" alt="06 More Builds"/>
+<img src="./assets/more-builds.svg" width="100%" alt="Experiments and creative lab"/>
 
 <!-- 07 · CONNECT -->
 <br/>
 <img src="./assets/section-07-header.svg" width="100%" alt="07 Connect"/>
 
 <p align="center">
-  <a href="mailto:you@example.com" target="_blank"><img src="https://img.shields.io/badge/EMAIL-YOU%40EXAMPLE.COM-D41E5C?style=flat-square&labelColor=240B14&color=D41E5C&logo=gmail&logoColor=F7ECEF" alt="EMAIL: YOU@EXAMPLE.COM" height="28"/></a> <a href="https://linkedin.com/in/your-linkedin" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-YOUR--LINKEDIN-D41E5C?style=flat-square&labelColor=240B14&color=D41E5C&logo=linkedin&logoColor=F7ECEF" alt="LINKEDIN: YOUR-LINKEDIN" height="28"/></a> <a href="https://leetcode.com/u/your_leetcode/" target="_blank"><img src="https://img.shields.io/badge/LEETCODE-YOUR__LEETCODE-D41E5C?style=flat-square&labelColor=240B14&color=D41E5C&logo=leetcode&logoColor=F7ECEF" alt="LEETCODE: YOUR_LEETCODE" height="28"/></a> <a href="https://yourname.github.io" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-YOURNAME.GITHUB.IO-D41E5C?style=flat-square&labelColor=240B14&color=D41E5C&logo=globe&logoColor=F7ECEF" alt="PORTFOLIO: YOURNAME.GITHUB.IO" height="28"/></a> <a href="https://your-portfolio.vercel.app" target="_blank"><img src="https://img.shields.io/badge/VIDEO%2520PORTFOLIO-VERCEL.APP-D41E5C?style=flat-square&labelColor=240B14&color=D41E5C&logo=vercel&logoColor=F7ECEF" alt="VIDEO PORTFOLIO: VERCEL.APP" height="28"/></a>
+  <a href="https://www.linkedin.com/in/muntaha-shafiq-2830213a8/" target="_blank"><img src="./assets/btn-social-1.svg" alt="LINKEDIN: MUNTAHA SHAFIQUE" height="32"/></a> &nbsp; <a href="https://github.com/muntaha-shafique/muntaha-portfolio" target="_blank"><img src="./assets/btn-social-2.svg" alt="PORTFOLIO: MUNTAHA-PORTFOLIO" height="32"/></a> &nbsp; <a href="https://github.com/muntaha-shafique" target="_blank"><img src="./assets/btn-social-3.svg" alt="GITHUB: MUNTAHA-SHAFIQUE" height="32"/></a> &nbsp; <a href="https://github.com/muntaha-shafique?tab=repositories" target="_blank"><img src="./assets/btn-social-4.svg" alt="REPOSITORIES: 38 PUBLIC BUILDS" height="32"/></a>
 </p>
 
 <br/>
-<img src="./assets/footer-banner.svg" width="100%" alt="Your Name Footer"/>
+<img src="./assets/footer-banner.svg" width="100%" alt="Muntaha Shafique Footer"/>
 
 </div>

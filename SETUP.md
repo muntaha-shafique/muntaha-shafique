@@ -1,35 +1,31 @@
-# Burgundy Editorial GitHub Profile — Setup Guide
+# Muntaha Shafique — Espresso Brown GitHub Profile README
 
-Everything in this folder is ready to push to your special GitHub profile repository (`YOUR_USERNAME/YOUR_USERNAME`).
+Everything is personalized for `@muntaha-shafique` in a rich **Espresso Brown / Antique Bronze / Champagne Gold** theme — designed to look crisp in **both GitHub Light Mode and Dark Mode** with zero `%20` badge bugs.
 
-## 1. Personalize your details (1 file!)
-Edit [`config.json`](./config.json) with:
-- Your `github_username`, `first_name`, `last_name`, `greeting_name`, `footer_name`
-- Your `terminal_handle`, `role_line`, `tagline`, `credentials_left`, `credentials_right`
-- Your `avatar_path` (optional! e.g. `"my-photo.jpg"` — it gets automatically base64-embedded inside `assets/hero-banner.svg` so it always loads crisply)
-- Your `social_links`, `about`, `recognition`, `projects`, `toolkit`, `certifications`
+## Quick Update Steps (replace old files in `muntaha-shafique/muntaha-shafique`)
 
-## 2. Regenerate all SVGs + README.md
-Run:
+### Option A — Git (Recommended)
+```bash
+git clone https://github.com/muntaha-shafique/muntaha-shafique.git
+# Replace all files inside with the extracted contents of this folder, then:
+git add -A
+git commit -m "feat: switch to personalized espresso-brown editorial profile"
+git push origin main
+```
+
+### Option B — Browser Upload
+1. Open `https://github.com/muntaha-shafique/muntaha-shafique`
+2. Click **Add file → Upload files**
+3. Drag & drop `README.md`, `config.json`, `generate.py`, `svg_theme.py`, `update_contributions.py`, and the `assets` folder (replace existing files) → **Commit changes**.
+4. Make sure `.github/workflows/update-contributions.yml` is committed so your real GitHub contributions refresh daily.
+
+## Enable Daily Live Stats
+1. Repo **Settings → Actions → General → Workflow permissions** → choose **Read and write permissions** → **Save**.
+2. Open **Actions** tab → **Update Espresso GitHub Profile Stats** → click **Run workflow**.
+
+## Customize Anytime
+Edit `config.json` (you can also set `"avatar_path": "photo.jpg"` to embed your photo inside the hero ring) and run:
 ```bash
 python generate.py
 ```
-Zero external Python packages are required!
-
-## 3. Publish to your GitHub Profile
-1. Create a **public** repository on GitHub whose name matches your exact GitHub username (e.g., if your username is `ali-dev`, create repo `ali-dev/ali-dev`).
-2. Copy/push everything from this folder into that repo:
-   ```bash
-   git init
-   git add .
-   git commit -m "feat: add burgundy editorial GitHub profile README"
-   git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/YOUR_USERNAME.git
-   git push -u origin main
-   ```
-3. Go to **Settings → Actions → General → Workflow permissions** and select **Read and write permissions**.
-4. Open the **Actions** tab → **Update Burgundy GitHub Profile Stats** → click **Run workflow**.  
-   It will fetch your real GitHub contributions, stars, PRs, commits, issues, and streak — and refresh them automatically every day!
-
-## Optional Tip
-For the sleek dark wine backdrop matching the video, view GitHub in **Dark Mode** (Settings → Appearance → Dark default).
+Zero extra Python packages needed!

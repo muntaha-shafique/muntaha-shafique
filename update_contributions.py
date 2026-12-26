@@ -24,7 +24,9 @@ CONFIG_PATH = ROOT / "config.json"
 GRAPHQL_QUERY = """
 query($login: String!) {
   user(login: $login) {
+    followers { totalCount }
     repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
+      totalCount
       nodes { stargazerCount }
     }
     contributionsCollection {
@@ -64,7 +66,7 @@ def fetch_github_data(username: str, token: str) -> dict[str, Any]:
         headers={
             "Authorization": f"Bearer {token}",
             "Content-Type": "application/json",
-            "User-Agent": "burgundy-github-profile-updater",
+            "User-Agent": "muntaha-profile-updater",
         },
         method="POST",
     )
@@ -125,8 +127,8 @@ def main() -> None:
         try:
             user = fetch_github_data(username, token)
             coll = user["contributionsCollection"]
-            cal = cal_weeks = coll["contributionCalendar"]
-            weeks_raw = cal_weeks["weeks"]
+            cal = coll["contributionCalendar"]
+            weeks_raw = cal["weeks"]
             weeks_out = []
             flat_days = []
             for w in weeks_raw[-53:]:
@@ -148,6 +150,8 @@ def main() -> None:
             last_d = dt.date.fromisoformat(flat_days[-1]["date"]).strftime("%b %Y").upper()
 
             stats = {
+                "total_repos": int(user["repositories"]["totalCount"]),
+                "followers": int(user["followers"]["totalCount"]),
                 "total_stars": stars,
                 "total_commits": int(coll["totalCommitContributions"]),
                 "total_prs": int(coll["totalPullRequestContributions"]),
@@ -166,13 +170,14 @@ def main() -> None:
         except (urllib.error.URLError, RuntimeError, KeyError) as exc:
             print(f"Warning: could not fetch live GitHub data ({exc}); using config fallback.")
     else:
-        print("No GH_TOKEN or placeholder username; generating preview SVGs from config.json.")
+        print("No GH_TOKEN; generating preview SVGs from config.json.")
 
-    contrib_svg = render_contribution_svg(username=username, weeks=weeks_out, stats=stats)
-    stats_svg = render_github_stats_svg(stats=stats)
-
-    (ASSETS / "contribution-snake.svg").write_text(contrib_svg, encoding="utf-8")
-    (ASSETS / "github-stats.svg").write_text(stats_svg, encoding="utf-8")
+    (ASSETS / "contribution-snake.svg").write_text(
+        render_contribution_svg(username=username, weeks=weeks_out, stats=stats), encoding="utf-8"
+    )
+    (ASSETS / "github-stats.svg").write_text(
+        render_github_stats_svg(stats=stats), encoding="utf-8"
+    )
     print("Wrote assets/contribution-snake.svg and assets/github-stats.svg")
 
 
