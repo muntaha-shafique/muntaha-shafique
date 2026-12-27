@@ -26,6 +26,10 @@ from svg_theme import (
     render_github_stats_svg,
     render_section_header,
 )
+try:
+    from particle_portrait import build_particle_portrait_svg
+except ImportError:
+    build_particle_portrait_svg = None
 
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "assets"
@@ -70,12 +74,29 @@ def render_hero(cfg: dict[str, Any]) -> str:
     cred_l = cfg.get("credentials_left", "")
     cred_r = cfg.get("credentials_right", "")
     orbit = cfg.get("orbit_labels", ["WEB", "UI/UX", "GEN AI"])
-    avatar_uri = load_avatar_data_uri(cfg.get("avatar_path", ""))
+    avatar_path_str = cfg.get("avatar_path", "")
+    avatar_style = cfg.get("avatar_style", "photo")
+    avatar_file = Path(avatar_path_str) if avatar_path_str else None
+    if avatar_file and not avatar_file.is_absolute():
+        avatar_file = ROOT / avatar_file
+
+    avatar_uri = "" if avatar_style == "particles" else load_avatar_data_uri(avatar_path_str)
     monogram = cfg.get("avatar_monogram", (first[:1] + last[:1]).upper())
 
-    cx, cy, r = 875, 196, 86
+    cx, cy, r = 868, 194, 102
+    ambient_particles_svg = ""
 
-    if avatar_uri:
+    if avatar_style == "particles" and avatar_file and avatar_file.exists() and build_particle_portrait_svg:
+        particles_svg, ambient_particles_svg = build_particle_portrait_svg(
+            avatar_file, cx=cx, cy=cy, radius=r, grid_n=72, seed=42
+        )
+        portrait_inner = f'''
+      <g clip-path="url(#avatarClip)">
+        <circle cx="{cx}" cy="{cy}" r="{r}" fill="#140C08"/>
+        <circle cx="{cx}" cy="{cy}" r="{r * 0.88:.1f}" fill="url(#portraitBackGlow)"/>
+        {particles_svg}
+      </g>'''
+    elif avatar_uri:
         portrait_inner = (
             f'<image href="{avatar_uri}" x="{cx - r}" y="{cy - r}" width="{r * 2}" height="{r * 2}" '
             f'preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>'
@@ -118,6 +139,11 @@ def render_hero(cfg: dict[str, Any]) -> str:
     <radialGradient id="monogramBg" cx="0.35" cy="0.25" r="0.8">
       <stop offset="0%" stop-color="#523320"/>
       <stop offset="100%" stop-color="#1D120C"/>
+    </radialGradient>
+    <radialGradient id="portraitBackGlow" cx="0.5" cy="0.45" r="0.6">
+      <stop offset="0%" stop-color="#A84F2A" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#3C2014" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#140C08" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="{COLORS["accent_soft"]}"/>
@@ -187,32 +213,35 @@ def render_hero(cfg: dict[str, Any]) -> str:
     <text x="52" y="352" font-family="{FONT_MONO}" font-size="9.8" letter-spacing="1.3" fill="{COLORS["muted"]}">{esc(cred_l)}</text>
     <text x="715" y="352" text-anchor="end" font-family="{FONT_MONO}" font-size="9.5" letter-spacing="1.2" fill="{COLORS["dim"]}">{esc(cred_r)}</text>
 
+    <!-- Ambient floating particle field & constellation hairlines -->
+    {ambient_particles_svg}
+
     <!-- Right portrait with animated orbital rings -->
-    <circle cx="{cx}" cy="{cy}" r="{r + 48}" stroke="{COLORS["accent_soft"]}" stroke-opacity="0.16" stroke-width="1" fill="none"/>
+    <circle cx="{cx}" cy="{cy}" r="{r + 42}" stroke="{COLORS["accent_soft"]}" stroke-opacity="0.14" stroke-width="1" fill="none"/>
     <g>
-      <circle cx="{cx}" cy="{cy}" r="{r + 28}" stroke="{COLORS["accent_bright"]}" stroke-opacity="0.36" stroke-width="1.2" stroke-dasharray="6 9" fill="none"/>
-      <circle cx="{cx + r + 28}" cy="{cy}" r="3.2" fill="{COLORS["accent_soft"]}"/>
-      <circle cx="{cx - r - 28}" cy="{cy}" r="2.6" fill="{COLORS["accent_bright"]}"/>
+      <circle cx="{cx}" cy="{cy}" r="{r + 22}" stroke="{COLORS["accent_bright"]}" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="5 8" fill="none"/>
+      <circle cx="{cx + r + 22}" cy="{cy}" r="3.2" fill="{COLORS["accent_soft"]}"/>
+      <circle cx="{cx - r - 22}" cy="{cy}" r="2.6" fill="{COLORS["accent_bright"]}"/>
       <animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="360 {cx} {cy}" dur="34s" repeatCount="indefinite"/>
     </g>
 
     <!-- Orbit labels -->
     <g font-family="{FONT_MONO}" font-size="9.5" letter-spacing="1.5" fill="{COLORS["accent_soft"]}" opacity="0.92">
-      <circle cx="{cx - 102}" cy="{cy - 84}" r="2.3" fill="{COLORS["accent_bright"]}"/>
-      <text x="{cx - 94}" y="{cy - 81}">{esc(orb_l0)}</text>
+      <circle cx="{cx - 124}" cy="{cy - 92}" r="2.3" fill="{COLORS["accent_bright"]}"/>
+      <text x="{cx - 116}" y="{cy - 89}">{esc(orb_l0)}</text>
 
-      <circle cx="{cx + 96}" cy="{cy - 54}" r="2.3" fill="{COLORS["accent_bright"]}"/>
-      <text x="{cx + 104}" y="{cy - 51}">{esc(orb_l1)}</text>
+      <circle cx="{cx + 116}" cy="{cy - 56}" r="2.3" fill="{COLORS["accent_bright"]}"/>
+      <text x="{cx + 124}" y="{cy - 53}">{esc(orb_l1)}</text>
 
-      <circle cx="{cx + 76}" cy="{cy + 94}" r="2.3" fill="{COLORS["accent_bright"]}"/>
-      <text x="{cx + 84}" y="{cy + 97}">{esc(orb_l2)}</text>
+      <circle cx="{cx + 90}" cy="{cy + 104}" r="2.3" fill="{COLORS["accent_bright"]}"/>
+      <text x="{cx + 98}" y="{cy + 107}">{esc(orb_l2)}</text>
     </g>
 
     <!-- Avatar halo & frame -->
-    <circle cx="{cx}" cy="{cy}" r="{r + 8}" fill="{COLORS["accent"]}" opacity="0.22" filter="url(#glowSoft)"/>
+    <circle cx="{cx}" cy="{cy}" r="{r + 8}" fill="#C46A3B" opacity="0.22" filter="url(#glowSoft)"/>
     {portrait_inner}
-    <circle cx="{cx}" cy="{cy}" r="{r + 2}" stroke="url(#ringGrad)" stroke-width="2.5" fill="none"/>
-    <circle cx="{cx}" cy="{cy}" r="{r + 9}" stroke="{COLORS["accent_soft"]}" stroke-opacity="0.34" stroke-width="0.9" fill="none"/>
+    <circle cx="{cx}" cy="{cy}" r="{r + 2}" stroke="url(#ringGrad)" stroke-width="2.2" fill="none"/>
+    <circle cx="{cx}" cy="{cy}" r="{r + 9}" stroke="{COLORS["accent_soft"]}" stroke-opacity="0.32" stroke-width="0.9" fill="none"/>
 
     <!-- Top-right tiny spark accent -->
     <path d="M{w - 46} 34 L{w - 43} 42 L{w - 35} 45 L{w - 43} 48 L{w - 46} 56 L{w - 49} 48 L{w - 57} 45 L{w - 49} 42 Z" fill="{COLORS["accent_soft"]}" opacity="0.75">
